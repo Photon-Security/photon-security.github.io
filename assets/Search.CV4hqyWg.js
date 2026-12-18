@@ -1,1 +1,0 @@
-import r from"./ArticleCatalogue.isPX-GAe.js";import{u as t}from"./jsxRuntime.module.kJjLVEAC.js";import"./hooks.module.CWwuo7Mu.js";import"./preact.module.EGlgVV74.js";import"./firebase-client.DPGP7YwB.js";import"./articles.BTzba1Vr.js";import"./i18n.n7AA6lZe.js";import"./ArticleVisibility.BCfN40OV.js";function f(){return t(r,{search:!0})}export{f as default};
