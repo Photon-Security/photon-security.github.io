@@ -1,0 +1,1 @@
+import{o as a,c as e,D as o}from"./i18n.n7AA6lZe.js";function n(){const t=document.documentElement.hasAttribute("data-lang-managed");document.getElementById("lang-notice")?.classList.toggle("hidden",t||e()===o)}a(n);n();
